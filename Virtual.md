@@ -1,0 +1,3 @@
+   2) O virtual box é totalmente necessário no desenrolar do processo. Para que a a área de transferência seja compartilhada entre host e hospedeiro, é necessário a extensão para o programa no site do próprio virtualbox, e, em seguida, reinstalar a extensão na máquina e ativar a aceleração 3D na mesma. Segui o seguinte tutorial:  http://askubuntu.com/questions/328459/how-to-enable-unity-3d-support-in-ubuntu-12-04-64-bit-virtual-box-with-host-wind
+    Alguns aprendizados:
+   2.1) Não criar disco dinamicamente alocado, sob pena de perder o trabalho posteriormente.  Caso deseje mudar o tamanho do referido disco, é possível através de: http://askubuntu.com/questions/101715/resizing-virtual-drive
