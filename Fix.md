@@ -2,5 +2,6 @@ Esta página reúne qualquer correção que não se enquadre noutro assunto.
 
 # UCK não retoma o build
 
-O UCK dá erro ao iniciar se tiver algum repositório inválido adicionado na sources list de uma livecd parcialmente pronta. Para isso, foi necessário modificar observar o log (build.log em tmp dentro de home) para e modificar a ordem de customização da distribuição de maneira que o terminal surgisse antes de rolar o apt-get update, dessa forma, editei a sourceslist e retireri os repositórios problemáticos, antes de continuar a customização. Segue o  tutorial:
-   https://answers.launchpad.net/uck/ question/140547
+O UCK dá erro ao iniciar, se houver algum repositório inválido adicionado à _sourceslist_ da Live CD parcialmente pronta. Para resolver isso foi necessário observar o log (arquivo `build.log` na pasta `tmp` do HOME do usuário), para e modificar a ordem de customização da distribuição de maneira que o Terminal surja antes de acontecer o `apt-get update`. Assim, a _sourceslist_ para deixar de ter os repositórios problemáticos, e somente dessa forma a customização pôde ser continuada. 
+
+- Tutorial de referência: "[apt-get error=100](https://answers.launchpad.net/uck/+question/140547)", uma questão no Launchpad do UCK
