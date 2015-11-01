@@ -1,4 +1,4 @@
-Dicas para configuração do hardware específico que interessa a nossa distribuição GNU/Linux.
+Dicas para configuração do hardware específico que interessa a nossa distro.
 
 # Adicionar todas as impressoras
 
