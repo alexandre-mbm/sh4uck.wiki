@@ -12,4 +12,4 @@ Tutorial:
 
 Aprendizados:
 
-1. Não criar disco dinamicamente alocado, sob pena de perder o trabalho posteriormente. Caso se deseje depois mudar o tamanho do referido disco: [Resizing Virtual drive](http://askubuntu.com/questions/101715/resizing-virtual-drive)
+1. Não criar disco dinamicamente alocado, sob pena de perder o trabalho posteriormente. Caso se faça necessário, depois haverá como mudar o tamanho do disco virtual: [Resizing Virtual drive](http://askubuntu.com/questions/101715/resizing-virtual-drive)
